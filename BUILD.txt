@@ -1,0 +1,8 @@
+1. Install JDK 17 (e.g. Temurin 17).
+2. In this folder run:   ./gradlew build        (Windows: gradlew.bat build)
+3. Your mod jar appears in build/libs/botmod-1.0.0.jar  (NOT the -sources jar)
+4. Put that jar in .minecraft/mods/ with Fabric Loader 0.15.11+ and Fabric API 0.92.2+1.20.1 for Minecraft 1.20.1.
+
+To test without installing: ./gradlew runClient
+
+In game:  /bot spawn   |   /bot say Hello!   |   /bot go 120 70 -40 I made it!
